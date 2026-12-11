@@ -1,0 +1,206 @@
+{
+ "source": "src/trailer.mp4",
+ "music": "src/music.mp3",
+ "out": "out/genshin73_v2.mp4",
+ "bpm": 100.45,
+ "offset": 1.8,
+ "startBeat": 100,
+ "fps": 60,
+ "rotate": true,
+ "shots": [
+  {
+   "in": 9.0,
+   "beats": 4,
+   "speed": 1,
+   "fx": [
+    "dip",
+    "drift"
+   ],
+   "note": "PELAN: gunung es"
+  },
+  {
+   "in": 16.0,
+   "beats": 4,
+   "speed": 1,
+   "fx": [
+    "xfade",
+    "drift"
+   ],
+   "note": "Anastasya berdoa, aura mulai"
+  },
+  {
+   "in": 222.4,
+   "beats": 2,
+   "speed": 1,
+   "fx": [
+    "xfade",
+    "drift"
+   ],
+   "note": "kenangan di bangku"
+  },
+  {
+   "in": 73.9,
+   "beats": 2,
+   "speed": 1,
+   "fx": [
+    "xfade",
+    "drift"
+   ],
+   "note": "tangan dan salju"
+  },
+  {
+   "in": 125.4,
+   "beats": 2,
+   "speed": 1,
+   "fx": [
+    "xfade",
+    "push"
+   ],
+   "note": "MASALAH: sosok emas turun"
+  },
+  {
+   "in": 130.8,
+   "beats": 1,
+   "speed": 1,
+   "fx": [
+    "punch"
+   ],
+   "note": "wajah sosok emas"
+  },
+  {
+   "in": 202.5,
+   "beats": 1,
+   "speed": 1,
+   "fx": [
+    "punch",
+    "push"
+   ],
+   "note": "musuh merah muncul"
+  },
+  {
+   "in": 69.52,
+   "beats": 1,
+   "speed": 1,
+   "fx": [
+    "push"
+   ],
+   "note": "tatapan sebelum drop"
+  },
+  {
+   "in": 280.95,
+   "beats": 2,
+   "speed": 1,
+   "fx": [
+    "flash",
+    "shake",
+    "pulse"
+   ],
+   "note": "PUNCAK/DROP: ledakan es"
+  },
+  {
+   "in": 55.42,
+   "beats": 1,
+   "speed": 0.82,
+   "fx": [
+    "punch"
+   ],
+   "note": "mata merah Danica"
+  },
+  {
+   "in": 94.38,
+   "beats": 2,
+   "speed": 1,
+   "fx": [
+    "flash",
+    "punch",
+    "pulse"
+   ],
+   "note": "Anastasya bertarung"
+  },
+  {
+   "in": 248.55,
+   "beats": 1,
+   "speed": 1,
+   "fx": [
+    "shake"
+   ],
+   "note": "kubus merah meledak"
+  },
+  {
+   "in": 58.62,
+   "beats": 1,
+   "speed": 1,
+   "fx": [
+    "punch"
+   ],
+   "note": "petir"
+  },
+  {
+   "in": 269.88,
+   "beats": 1,
+   "speed": 1,
+   "fx": [
+    "punch"
+   ],
+   "note": "Aether menyerang"
+  },
+  {
+   "in": 271.73,
+   "beats": 1,
+   "speed": 1,
+   "fx": [
+    "shake"
+   ],
+   "note": "impact frame ledakan"
+  },
+  {
+   "in": 278.44,
+   "beats": 1,
+   "speed": 1,
+   "fx": [
+    "punch"
+   ],
+   "note": "lompatan biru"
+  },
+  {
+   "in": 255.1,
+   "beats": 2,
+   "speed": 1,
+   "fx": [
+    "punch",
+    "drift"
+   ],
+   "note": "Aether meraih Lumine"
+  },
+  {
+   "in": 293.22,
+   "beats": 1,
+   "speed": 1,
+   "fx": [
+    "shake"
+   ],
+   "note": "lingkaran sihir menembak"
+  },
+  {
+   "in": 294.12,
+   "beats": 1,
+   "speed": 1,
+   "fx": [
+    "flash",
+    "punch"
+   ],
+   "note": "laser"
+  },
+  {
+   "in": 287.74,
+   "beats": 2,
+   "speed": 0.95,
+   "fx": [
+    "flash",
+    "drift",
+    "fadeout"
+   ],
+   "note": "tatapan penutup"
+  }
+ ]
+}

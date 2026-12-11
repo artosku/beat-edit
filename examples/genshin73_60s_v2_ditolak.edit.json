@@ -1,0 +1,448 @@
+{
+ "source": "src/trailer.mp4",
+ "music": "src/music.mp3",
+ "out": "out/genshin73_60s_v2.mp4",
+ "bpm": 100.45,
+ "offset": 1.8,
+ "startBeat": -3.0135,
+ "fps": 60,
+ "rotate": true,
+ "audioFade": 1.6,
+ "shots": [
+  {
+   "in": 9.0,
+   "beats": 3.9645,
+   "speed": 1,
+   "fx": [
+    "dip",
+    "drift"
+   ],
+   "note": "PELAN: gunung es"
+  },
+  {
+   "in": 16.0,
+   "beats": 4.0137,
+   "speed": 1,
+   "fx": [
+    "xfade",
+    "drift"
+   ],
+   "note": "Anastasya berdoa"
+  },
+  {
+   "in": 73.9,
+   "beats": 2.002,
+   "speed": 1,
+   "fx": [
+    "xfade",
+    "drift"
+   ],
+   "note": "tangan dan salju"
+  },
+  {
+   "in": 130.8,
+   "beats": 1.0332,
+   "speed": 1,
+   "fx": [
+    "xfade",
+    "push"
+   ],
+   "note": "sosok emas"
+  },
+  {
+   "in": 69.52,
+   "beats": 0.9688,
+   "speed": 1,
+   "fx": [
+    "push"
+   ],
+   "note": "tatapan sebelum drop"
+  },
+  {
+   "in": 280.95,
+   "beats": 2.4977,
+   "speed": 0.88,
+   "fx": [
+    "flash",
+    "shake",
+    "pulse"
+   ],
+   "note": "DROP 1: ledakan es"
+  },
+  {
+   "in": 241.9,
+   "beats": 0.4956,
+   "speed": 1,
+   "fx": [
+    "punch"
+   ],
+   "note": "roda emas"
+  },
+  {
+   "in": 202.5,
+   "beats": 1.001,
+   "speed": 1,
+   "fx": [
+    "punch",
+    "push"
+   ],
+   "note": "sosok merah"
+  },
+  {
+   "in": 94.38,
+   "beats": 2.4977,
+   "speed": 1,
+   "fx": [
+    "punch",
+    "pulse"
+   ],
+   "note": "bertarung"
+  },
+  {
+   "in": 140.35,
+   "beats": 1.5064,
+   "speed": 1,
+   "fx": [
+    "flash",
+    "pulse",
+    "drift"
+   ],
+   "note": "bangkit"
+  },
+  {
+   "in": 248.16,
+   "beats": 2.4977,
+   "speed": 1,
+   "fx": [
+    "punch",
+    "pulse"
+   ],
+   "note": "kubus meledak"
+  },
+  {
+   "in": 269.88,
+   "beats": 0.4956,
+   "speed": 1,
+   "fx": [
+    "punch"
+   ],
+   "note": "Aether menyerang"
+  },
+  {
+   "in": 271.73,
+   "beats": 1.001,
+   "speed": 1,
+   "fx": [
+    "shake"
+   ],
+   "note": "impact frame"
+  },
+  {
+   "in": 193.5,
+   "beats": 2.5074,
+   "speed": 1,
+   "fx": [
+    "punch",
+    "push"
+   ],
+   "note": "tangan meraih bintang"
+  },
+  {
+   "in": 261.5,
+   "beats": 1.4967,
+   "speed": 1,
+   "fx": [
+    "punch",
+    "drift"
+   ],
+   "note": "boss"
+  },
+  {
+   "in": 83.9,
+   "beats": 2.4977,
+   "speed": 1,
+   "fx": [
+    "flash",
+    "pulse"
+   ],
+   "note": "sayap es"
+  },
+  {
+   "in": 100.1,
+   "beats": 1.5064,
+   "speed": 1,
+   "fx": [
+    "punch",
+    "pulse"
+   ],
+   "note": "es vs boss"
+  },
+  {
+   "in": 250.9,
+   "beats": 0.9913,
+   "speed": 1,
+   "fx": [
+    "punch"
+   ],
+   "note": "arena merah"
+  },
+  {
+   "in": 273.45,
+   "beats": 1.5064,
+   "speed": 0.9,
+   "fx": [
+    "shake"
+   ],
+   "note": "ledakan biru"
+  },
+  {
+   "in": 263.55,
+   "beats": 1.4967,
+   "speed": 1,
+   "fx": [
+    "punch",
+    "pulse"
+   ],
+   "note": "berdua lawan boss"
+  },
+  {
+   "in": 97.2,
+   "beats": 2.2547,
+   "speed": 0.7,
+   "fx": [
+    "shake"
+   ],
+   "note": "hantaman es"
+  },
+  {
+   "in": 144.55,
+   "beats": 1.7493,
+   "speed": 0.87,
+   "fx": [
+    "flash",
+    "pulse"
+   ],
+   "note": "lingkaran cahaya"
+  },
+  {
+   "in": 196.55,
+   "beats": 2.2547,
+   "speed": 1,
+   "fx": [
+    "punch",
+    "drift"
+   ],
+   "note": "dunia retak"
+  },
+  {
+   "in": 132.6,
+   "beats": 1.7396,
+   "speed": 1,
+   "fx": [
+    "punch",
+    "push"
+   ],
+   "note": "kubah di atas kota"
+  },
+  {
+   "in": 114.75,
+   "beats": 4.004,
+   "speed": 1,
+   "fx": [
+    "xfade",
+    "drift"
+   ],
+   "note": "MEREDA: kristal raksasa"
+  },
+  {
+   "in": 107.1,
+   "beats": 4.004,
+   "speed": 1,
+   "fx": [
+    "xfade",
+    "push"
+   ],
+   "note": "hampir hening: menengadah"
+  },
+  {
+   "in": 125.4,
+   "beats": 4.0137,
+   "speed": 0.9,
+   "fx": [
+    "flash",
+    "drift"
+   ],
+   "note": "hit: sosok emas turun"
+  },
+  {
+   "in": 128.0,
+   "beats": 3.9943,
+   "speed": 1,
+   "fx": [
+    "xfade",
+    "drift"
+   ],
+   "note": "zirah emas"
+  },
+  {
+   "in": 142.15,
+   "beats": 2.002,
+   "speed": 0.78,
+   "fx": [
+    "punch",
+    "drift"
+   ],
+   "note": "wajah dewa"
+  },
+  {
+   "in": 134.85,
+   "beats": 1.9826,
+   "speed": 1,
+   "fx": [
+    "punch",
+    "drift"
+   ],
+   "note": "Aether"
+  },
+  {
+   "in": 27.95,
+   "beats": 4.004,
+   "speed": 0.97,
+   "fx": [
+    "xfade",
+    "drift"
+   ],
+   "note": "tarik napas: memandang kota"
+  },
+  {
+   "in": 287.74,
+   "beats": 2.002,
+   "speed": 1,
+   "fx": [
+    "punch",
+    "push"
+   ],
+   "note": "NAIK LAGI: mata terbuka"
+  },
+  {
+   "in": 285.08,
+   "beats": 1.001,
+   "speed": 0.95,
+   "fx": [
+    "flash",
+    "shake"
+   ],
+   "note": "ledakan cahaya"
+  },
+  {
+   "in": 286.12,
+   "beats": 1.001,
+   "speed": 0.7,
+   "fx": [
+    "punch"
+   ],
+   "note": "tangan dan bumi"
+  },
+  {
+   "in": 291.0,
+   "beats": 2.002,
+   "speed": 1,
+   "fx": [
+    "push",
+    "pulse"
+   ],
+   "note": "lingkaran sihir"
+  },
+  {
+   "in": 293.22,
+   "beats": 1.001,
+   "speed": 1,
+   "fx": [
+    "shake"
+   ],
+   "note": "impact"
+  },
+  {
+   "in": 294.12,
+   "beats": 0.9913,
+   "speed": 1,
+   "fx": [
+    "flash",
+    "punch"
+   ],
+   "note": "laser"
+  },
+  {
+   "in": 295.0,
+   "beats": 2.0117,
+   "speed": 1,
+   "fx": [
+    "punch",
+    "drift"
+   ],
+   "note": "laser menembus"
+  },
+  {
+   "in": 255.1,
+   "beats": 1.7493,
+   "speed": 1,
+   "fx": [
+    "flash",
+    "drift"
+   ],
+   "note": "Aether meraih Lumine"
+  },
+  {
+   "in": 222.4,
+   "beats": 4.2276,
+   "speed": 0.92,
+   "fx": [
+    "xfade",
+    "drift"
+   ],
+   "note": "HENING: bangku"
+  },
+  {
+   "in": 167.4,
+   "beats": 4.0137,
+   "speed": 0.86,
+   "fx": [
+    "xfade",
+    "drift"
+   ],
+   "note": "tangan menyentuh kristal"
+  },
+  {
+   "in": 170.45,
+   "beats": 3.9943,
+   "speed": 1,
+   "fx": [
+    "xfade",
+    "pulse",
+    "drift"
+   ],
+   "note": "dunia kristal"
+  },
+  {
+   "in": 178.9,
+   "beats": 4.004,
+   "speed": 1,
+   "fx": [
+    "xfade",
+    "drift"
+   ],
+   "note": "profil"
+  },
+  {
+   "in": 228.05,
+   "beats": 4.4706,
+   "speed": 0.9,
+   "fx": [
+    "xfade",
+    "drift",
+    "fadelong"
+   ],
+   "note": "penutup: dia menoleh"
+  }
+ ]
+}

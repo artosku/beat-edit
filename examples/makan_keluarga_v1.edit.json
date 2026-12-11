@@ -1,0 +1,554 @@
+{
+ "source": "C:/Users/andi.pramana/Downloads/iPhone_30Nov_ke_atas/2026-11-30/IMG_2919.MOV",
+ "music": "src/music.m4a",
+ "out": "out/makan_keluarga_v1.mp4",
+ "bpm": 126.0,
+ "offset": 1.62,
+ "startBeat": -3.402,
+ "fps": 60,
+ "rotate": false,
+ "audioFade": 0.5,
+ "shots": [
+  {
+   "src": "C:/Users/andi.pramana/Downloads/iPhone_30Nov_ke_atas/2026-11-30/IMG_2919.MOV",
+   "in": 0.3,
+   "beats": 3.315,
+   "speed": 1,
+   "fx": [
+    "dip",
+    "drift",
+    "lift"
+   ],
+   "note": "TIBA: saung di atas kolam"
+  },
+  {
+   "src": "C:/Users/andi.pramana/Downloads/iPhone_30Nov_ke_atas/2026-11-30/IMG_2918.MOV",
+   "in": 0.5,
+   "beats": 4.035,
+   "speed": 1,
+   "fx": [
+    "xfade",
+    "drift"
+   ],
+   "note": "lorong bambu"
+  },
+  {
+   "src": "C:/Users/andi.pramana/Downloads/iPhone_30Nov_ke_atas/2026-11-30/IMG_2914.MOV",
+   "in": 1.0,
+   "beats": 3.9863,
+   "speed": 1,
+   "fx": [
+    "xfade",
+    "push"
+   ],
+   "note": "keluarga dari jauh"
+  },
+  {
+   "src": "C:/Users/andi.pramana/Downloads/iPhone_30Nov_ke_atas/2026-11-30/IMG_2900.MOV",
+   "in": 0.05,
+   "beats": 3.9863,
+   "speed": 1,
+   "fx": [
+    "xfade",
+    "drift"
+   ],
+   "note": "Bapak dan Ibu"
+  },
+  {
+   "src": "C:/Users/andi.pramana/Downloads/iPhone_30Nov_ke_atas/2026-11-30/IMG_2937.MOV",
+   "in": 0.5,
+   "beats": 4.0107,
+   "speed": 1,
+   "fx": [
+    "bump",
+    "drift"
+   ],
+   "note": "NGUMPUL: beat penuh masuk"
+  },
+  {
+   "src": "C:/Users/andi.pramana/Downloads/iPhone_30Nov_ke_atas/2026-11-30/IMG_2907.MOV",
+   "in": 0.4,
+   "beats": 3.9863,
+   "speed": 1,
+   "fx": [
+    "bump",
+    "drift"
+   ],
+   "note": "tikar keluarga"
+  },
+  {
+   "src": "C:/Users/andi.pramana/Downloads/iPhone_30Nov_ke_atas/2026-11-30/IMG_2902.MOV",
+   "in": 1.2,
+   "beats": 4.0107,
+   "speed": 1,
+   "fx": [
+    "bump",
+    "drift"
+   ],
+   "note": "si kecil"
+  },
+  {
+   "src": "C:/Users/andi.pramana/Downloads/iPhone_30Nov_ke_atas/2026-11-30/IMG_2909.MOV",
+   "in": 1.0,
+   "beats": 2.1333,
+   "speed": 1,
+   "fx": [
+    "bump",
+    "push"
+   ],
+   "note": "kucing numpang"
+  },
+  {
+   "src": "C:/Users/andi.pramana/Downloads/iPhone_30Nov_ke_atas/2026-11-30/IMG_2906.MOV",
+   "in": 0.5,
+   "beats": 1.8773,
+   "speed": 1,
+   "fx": [
+    "bump"
+   ],
+   "note": "ketawa"
+  },
+  {
+   "src": "C:/Users/andi.pramana/Downloads/iPhone_30Nov_ke_atas/2026-11-30/IMG_2927.MOV",
+   "in": 0.8,
+   "beats": 2.0724,
+   "speed": 1,
+   "fx": [
+    "bump",
+    "push"
+   ],
+   "note": "pose"
+  },
+  {
+   "src": "C:/Users/andi.pramana/Downloads/iPhone_30Nov_ke_atas/2026-11-30/IMG_2949.MOV",
+   "in": 3.6,
+   "beats": 3.9253,
+   "speed": 1,
+   "fx": [
+    "bump"
+   ],
+   "note": "buka menu"
+  },
+  {
+   "src": "C:/Users/andi.pramana/Downloads/iPhone_30Nov_ke_atas/2026-11-30/IMG_2950.MOV",
+   "in": 0.4,
+   "beats": 1.987,
+   "speed": 1,
+   "fx": [
+    "bump",
+    "push"
+   ],
+   "note": "pilih makanan"
+  },
+  {
+   "src": "C:/Users/andi.pramana/Downloads/iPhone_30Nov_ke_atas/2026-11-30/IMG_2905.MOV",
+   "in": 0.6,
+   "beats": 2.0236,
+   "speed": 1,
+   "fx": [
+    "bump",
+    "push"
+   ],
+   "note": "dapur"
+  },
+  {
+   "src": "C:/Users/andi.pramana/Downloads/iPhone_30Nov_ke_atas/2026-11-30/IMG_2930.MOV",
+   "in": 3.9,
+   "beats": 2.0114,
+   "speed": 1,
+   "fx": [
+    "bump"
+   ],
+   "note": "pelayan datang"
+  },
+  {
+   "src": "C:/Users/andi.pramana/Downloads/iPhone_30Nov_ke_atas/2026-11-30/IMG_2924.MOV",
+   "in": 0.4,
+   "beats": 2.0358,
+   "speed": 1,
+   "fx": [
+    "bump",
+    "push"
+   ],
+   "note": "CAMILAN: pisang bakar"
+  },
+  {
+   "src": "C:/Users/andi.pramana/Downloads/iPhone_30Nov_ke_atas/2026-11-30/IMG_2931.MOV",
+   "in": 1.0,
+   "beats": 1.9505,
+   "speed": 1,
+   "fx": [
+    "bump",
+    "push"
+   ],
+   "note": "gorengan"
+  },
+  {
+   "src": "C:/Users/andi.pramana/Downloads/iPhone_30Nov_ke_atas/2026-11-30/IMG_2938.MOV",
+   "in": 2.4,
+   "beats": 3.9741,
+   "speed": 1,
+   "fx": [
+    "bump",
+    "drift"
+   ],
+   "note": "tangan mengambil"
+  },
+  {
+   "src": "C:/Users/andi.pramana/Downloads/iPhone_30Nov_ke_atas/2026-11-30/IMG_2926.MOV",
+   "in": 0.9,
+   "beats": 2.0968,
+   "speed": 1,
+   "fx": [
+    "bump",
+    "push"
+   ],
+   "note": "si kecil gigit roti"
+  },
+  {
+   "src": "C:/Users/andi.pramana/Downloads/iPhone_30Nov_ke_atas/2026-11-30/IMG_2929.MOV",
+   "in": 0.3,
+   "beats": 1.9261,
+   "speed": 1,
+   "fx": [
+    "bump"
+   ],
+   "note": "makan bareng Ibu"
+  },
+  {
+   "src": "C:/Users/andi.pramana/Downloads/iPhone_30Nov_ke_atas/2026-11-30/IMG_2928.MOV",
+   "in": 0.5,
+   "beats": 2.5478,
+   "speed": 1,
+   "fx": [
+    "bump",
+    "push"
+   ],
+   "note": "lahap"
+  },
+  {
+   "src": "C:/Users/andi.pramana/Downloads/iPhone_30Nov_ke_atas/2026-11-30/IMG_2925.MOV",
+   "in": 1.55,
+   "beats": 3.9619,
+   "speed": 1,
+   "fx": [
+    "bump"
+   ],
+   "note": "roti disodorkan ke kamera"
+  },
+  {
+   "src": "C:/Users/andi.pramana/Downloads/iPhone_30Nov_ke_atas/2026-11-30/IMG_2970.MOV",
+   "in": 0.0,
+   "beats": 1.475,
+   "speed": 1,
+   "fx": [
+    "bump",
+    "push"
+   ],
+   "note": "muka lucu"
+  },
+  {
+   "src": "C:/Users/andi.pramana/Downloads/iPhone_30Nov_ke_atas/2026-11-30/IMG_2947.MOV",
+   "in": 3.9,
+   "beats": 4.0229,
+   "speed": 1,
+   "fx": [
+    "bump",
+    "drift"
+   ],
+   "note": "minum jus"
+  },
+  {
+   "src": "C:/Users/andi.pramana/Downloads/iPhone_30Nov_ke_atas/2026-11-30/IMG_2953.MOV",
+   "in": 0.4,
+   "beats": 3.9741,
+   "speed": 0.9,
+   "fx": [
+    "xfade",
+    "drift"
+   ],
+   "note": "TARIK NAPAS: hidangan utama datang"
+  },
+  {
+   "src": "C:/Users/andi.pramana/Downloads/iPhone_30Nov_ke_atas/2026-11-30/IMG_2954.MOV",
+   "in": 0.8,
+   "beats": 4.0107,
+   "speed": 1,
+   "fx": [
+    "xfade",
+    "push"
+   ],
+   "note": "nasi dan lauk"
+  },
+  {
+   "src": "C:/Users/andi.pramana/Downloads/iPhone_30Nov_ke_atas/2026-11-30/IMG_2956.MOV",
+   "in": 15.7,
+   "beats": 4.0107,
+   "speed": 1,
+   "fx": [
+    "push"
+   ],
+   "note": "sate diletakkan"
+  },
+  {
+   "src": "C:/Users/andi.pramana/Downloads/iPhone_30Nov_ke_atas/2026-11-30/IMG_2961.MOV",
+   "in": 1.0,
+   "beats": 1.9992,
+   "speed": 1,
+   "fx": [
+    "push"
+   ],
+   "note": "teh dituang"
+  },
+  {
+   "src": "C:/Users/andi.pramana/Downloads/iPhone_30Nov_ke_atas/2026-11-30/IMG_2960.MOV",
+   "in": 2.0,
+   "beats": 1.987,
+   "speed": 1,
+   "fx": [
+    "push"
+   ],
+   "note": "nasi disendok"
+  },
+  {
+   "src": "C:/Users/andi.pramana/Downloads/iPhone_30Nov_ke_atas/2026-11-30/IMG_2959.MOV",
+   "in": 0.2,
+   "beats": 1.9992,
+   "speed": 1,
+   "fx": [
+    "flash",
+    "shake",
+    "pulse"
+   ],
+   "note": "DROP: sate penuh meja"
+  },
+  {
+   "src": "C:/Users/andi.pramana/Downloads/iPhone_30Nov_ke_atas/2026-11-30/IMG_2963.MOV",
+   "in": 2.2,
+   "beats": 4.0472,
+   "speed": 1,
+   "fx": [
+    "punch",
+    "pulse"
+   ],
+   "note": "satu tikar makan bareng"
+  },
+  {
+   "src": "C:/Users/andi.pramana/Downloads/iPhone_30Nov_ke_atas/2026-11-30/IMG_2969.MOV",
+   "in": 1.6,
+   "beats": 1.9627,
+   "speed": 1,
+   "fx": [
+    "punch"
+   ],
+   "note": "meja ramai"
+  },
+  {
+   "src": "C:/Users/andi.pramana/Downloads/iPhone_30Nov_ke_atas/2026-11-30/IMG_2968.MOV",
+   "in": 0.4,
+   "beats": 1.9992,
+   "speed": 1,
+   "fx": [
+    "bump",
+    "push"
+   ],
+   "note": "sate disikat"
+  },
+  {
+   "src": "C:/Users/andi.pramana/Downloads/iPhone_30Nov_ke_atas/2026-11-30/IMG_2964.MOV",
+   "in": 2.9,
+   "beats": 1.987,
+   "speed": 1,
+   "fx": [
+    "bump"
+   ],
+   "note": "Bapak Ibu makan"
+  },
+  {
+   "src": "C:/Users/andi.pramana/Downloads/iPhone_30Nov_ke_atas/2026-11-30/IMG_2965.MOV",
+   "in": 8.0,
+   "beats": 1.0118,
+   "speed": 1,
+   "fx": [
+    "bump"
+   ],
+   "note": "suap"
+  },
+  {
+   "src": "C:/Users/andi.pramana/Downloads/iPhone_30Nov_ke_atas/2026-11-30/IMG_2967.MOV",
+   "in": 0.3,
+   "beats": 1.0362,
+   "speed": 1,
+   "fx": [
+    "bump"
+   ],
+   "note": "lahap"
+  },
+  {
+   "src": "C:/Users/andi.pramana/Downloads/iPhone_30Nov_ke_atas/2026-11-30/IMG_2951.MOV",
+   "in": 3.6,
+   "beats": 1.9627,
+   "speed": 1,
+   "fx": [
+    "punch"
+   ],
+   "note": "ngobrol sambil makan"
+  },
+  {
+   "src": "C:/Users/andi.pramana/Downloads/iPhone_30Nov_ke_atas/2026-11-30/IMG_2958.MOV",
+   "in": 1.2,
+   "beats": 0.9996,
+   "speed": 1,
+   "fx": [
+    "bump",
+    "push"
+   ],
+   "note": "sop dan es"
+  },
+  {
+   "src": "C:/Users/andi.pramana/Downloads/iPhone_30Nov_ke_atas/2026-11-30/IMG_2957.MOV",
+   "in": 0.5,
+   "beats": 0.9874,
+   "speed": 1,
+   "fx": [
+    "bump"
+   ],
+   "note": "sate lagi"
+  },
+  {
+   "src": "C:/Users/andi.pramana/Downloads/iPhone_30Nov_ke_atas/2026-11-30/IMG_2956.MOV",
+   "in": 0.2,
+   "beats": 2.0114,
+   "speed": 1,
+   "fx": [
+    "punch"
+   ],
+   "note": "si kecil minta"
+  },
+  {
+   "src": "C:/Users/andi.pramana/Downloads/iPhone_30Nov_ke_atas/2026-11-30/IMG_2941.MOV",
+   "in": 0.8,
+   "beats": 2.0358,
+   "speed": 1,
+   "fx": [
+    "bump",
+    "push"
+   ],
+   "note": "gorengan lagi"
+  },
+  {
+   "src": "C:/Users/andi.pramana/Downloads/iPhone_30Nov_ke_atas/2026-11-30/IMG_2935.MOV",
+   "in": 3.9,
+   "beats": 1.9627,
+   "speed": 1,
+   "fx": [
+    "punch"
+   ],
+   "note": "si kecil makan"
+  },
+  {
+   "src": "C:/Users/andi.pramana/Downloads/iPhone_30Nov_ke_atas/2026-11-30/IMG_2948.MOV",
+   "in": 5.6,
+   "beats": 2.048,
+   "speed": 1,
+   "fx": [
+    "bump"
+   ],
+   "note": "keliling tikar"
+  },
+  {
+   "src": "C:/Users/andi.pramana/Downloads/iPhone_30Nov_ke_atas/2026-11-30/IMG_2956.MOV",
+   "in": 4.0,
+   "beats": 1.9749,
+   "speed": 1,
+   "fx": [
+    "punch",
+    "pulse"
+   ],
+   "note": "semua menoleh senyum"
+  },
+  {
+   "src": "C:/Users/andi.pramana/Downloads/iPhone_30Nov_ke_atas/2026-11-30/IMG_2963.MOV",
+   "in": 7.0,
+   "beats": 3.9985,
+   "speed": 1,
+   "fx": [
+    "flash",
+    "pulse",
+    "push"
+   ],
+   "note": "sekeluarga utuh"
+  },
+  {
+   "src": "C:/Users/andi.pramana/Downloads/iPhone_30Nov_ke_atas/2026-11-30/IMG_2925.MOV",
+   "in": 5.9,
+   "beats": 1.9749,
+   "speed": 0.9,
+   "fx": [
+    "xfade",
+    "push"
+   ],
+   "note": "PULANG: tawa si kecil"
+  },
+  {
+   "src": "C:/Users/andi.pramana/Downloads/iPhone_30Nov_ke_atas/2026-11-30/IMG_E2955.MOV",
+   "in": 0.0,
+   "beats": 1.9992,
+   "speed": 0.95,
+   "fx": [
+    "xfade",
+    "drift",
+    "lift"
+   ],
+   "note": "si kecil dan Ibu"
+  },
+  {
+   "src": "C:/Users/andi.pramana/Downloads/iPhone_30Nov_ke_atas/2026-11-30/IMG_2975.MOV",
+   "in": 0.0,
+   "beats": 2.0602,
+   "speed": 0.95,
+   "fx": [
+    "xfade",
+    "drift",
+    "lift"
+   ],
+   "note": "Bapak Ibu berjalan"
+  },
+  {
+   "src": "C:/Users/andi.pramana/Downloads/iPhone_30Nov_ke_atas/2026-11-30/IMG_2976.MOV",
+   "in": 0.0,
+   "beats": 1.8895,
+   "speed": 0.95,
+   "fx": [
+    "xfade",
+    "drift",
+    "lift"
+   ],
+   "note": "memandang taman"
+  },
+  {
+   "src": "C:/Users/andi.pramana/Downloads/iPhone_30Nov_ke_atas/2026-11-30/IMG_2974.MOV",
+   "in": 0.2,
+   "beats": 3.011,
+   "speed": 1,
+   "fx": [
+    "xfade",
+    "drift"
+   ],
+   "note": "jalan pulang"
+  },
+  {
+   "src": "C:/Users/andi.pramana/Downloads/iPhone_30Nov_ke_atas/2026-11-30/IMG_2913.MOV",
+   "in": 0.4,
+   "beats": 3.4875,
+   "speed": 1,
+   "fx": [
+    "flash",
+    "drift",
+    "lift",
+    "fadelong"
+   ],
+   "note": "hentakan terakhir: saung dari jauh"
+  }
+ ]
+}
